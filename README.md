@@ -1,3 +1,4 @@
+
 # 🔍 Kafka Fraud Detection
 
 Real-time fraud detection system built with **Java 21**, **Spring Boot 3** and **Kafka Streams**.  
